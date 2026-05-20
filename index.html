@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hunt</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- STAGE 1 -->
+<div id="stage1" class="stage active">
+  <input id="input" placeholder="ENTER CODE" />
+  <button onclick="check()">Unlock</button>
+  <p id="message"></p>
+</div>
+
+<div id="stage2" class="stage">
+  <div class="overlay">
+    <h1>ADRET</h1>
+    <p>n. the sunny side of a mountain in direct sunlight</p>
+  </div>
+
+  <button onclick="revealFinal()">to the prize</button>
+</div>
+
+<div id="stage3" class="stage">
+  <div class="reward-content">
+    <h1>UNLOCKED</h1>
+    <p>🎈 Your reward awaits</p>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
